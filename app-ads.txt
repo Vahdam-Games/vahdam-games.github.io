@@ -1,4 +1,4 @@
-# Vahdam Games - authorised ad sellers (IAB app-ads.txt). ironSource / LevelPlay publisher 698273.
+# Vivek Madhav - authorised ad sellers (IAB app-ads.txt). ironSource / LevelPlay publisher 698273.
 ironsrc.com, 698273, DIRECT
 # ironSource authorised resellers (docs.unity.com/en-us/grow/programmatic/ironsource-exchange/app-ads-txt, copied 2026-11-09)
 media.net, 8CUH2L333, RESELLER
@@ -127,7 +127,6 @@ openx.com, 561470659, RESELLER, 6a698e2ec38604c6
 rubiconproject.com, 28409, RESELLER, 0bfd66d529a55807
 monetrix.ai, 10697, RESELLER
 # Unity Ads (bidding network in LevelPlay mediation) - Unity developer ID 3377951
-
 unity.com, 3377951, DIRECT, 96cabb5fbdde37a7
 # Unity Ads authorised resellers (Unity dashboard > Monetization > Organization settings > App-ads.txt, copied 2026-11-29)
 adwmg.com, 159512, RESELLER, c9688a22012618e7
@@ -232,6 +231,5 @@ vidoomy.com, 8953515, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
-
 CONTACT=vahdam.games.communication@outlook.com
 OWNERDOMAIN=vahdam-games.github.io
